@@ -1,0 +1,12 @@
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+.env.local
+.env*.local
+
+# Secrets
+appsettings.Production.json
+*.db
